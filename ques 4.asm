@@ -1,0 +1,9 @@
+ORG 0000H
+
+CLR A
+ORL A, #06H
+ORL A, #60H
+ANL A, #0FFH
+ORL A, #05H
+
+END
